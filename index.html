@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puerto Lagier | Cabañas Exclusivas en Candelaria, Misiones</title>
+    <meta name="description" content="Desconectá para reconectar. Complejo de cabañas en Candelaria, Misiones, a orillas del río Paraná. Un refugio de naturaleza, paz y descanso." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container container-nav">
+            <a href="#" class="logo">
+                <img src="logo/logo puerto lagier vectores-01.png" alt="Puerto Lagier">
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#experiencia">Experiencia</a>
+                <a href="#cabanas">Cabañas</a>
+                <a href="#galeria">Galería</a>
+                <a href="#opiniones">Opiniones</a>
+                <a href="#ubicacion">Ubicación</a>
+            </div>
+            <a href="#reservar" class="btn btn-outline">Reservar</a>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in-up">
+            <span class="location-badge"><i class="ph ph-map-pin"></i> Candelaria, Misiones</span>
+            <h1 class="hero-title">Desconectá para reconectar.</h1>
+            <p class="hero-subtitle">Tu refugio exclusivo a orillas del Paraná. Un espacio donde el tiempo se frena y la naturaleza abraza.</p>
+            <div class="hero-actions">
+                <a href="#reservar" class="btn btn-primary">Reservar ahora</a>
+                <a href="#experiencia" class="btn btn-secondary">Descubrir más</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sobre el Lugar -->
+    <section id="experiencia" class="section about">
+        <div class="container grid-about">
+            <div class="about-text reveal">
+                <h4 class="section-kicker">Nuestra Historia</h4>
+                <h2 class="section-title">El antiguo puerto familiar, hoy tu santuario de descanso.</h2>
+                <p>Nacido como homenaje a nuestros antepasados y al antiguo puerto donde alguna vez partía la yerba mate por las aguas del Paraná, <strong>Puerto Lagier</strong> se ha transformado en un ecosistema pensado para el relax profundo.</p>
+                <p>Ubicados a minutos de Posadas, ofrecemos un equilibrio perfecto entre confort estético y la espesura de la selva misionera. Vení a disfrutar de fogones bajo las estrellas, tardes en kayak y el sonido del río.</p>
+                <div class="features-list">
+                    <div class="feature-item">
+                        <i class="ph ph-tree-evergreen"></i>
+                        <span>Entorno Natural Intacto</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="ph ph-waves"></i>
+                        <span>Acceso Directo al Río</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="ph ph-paw-print"></i>
+                        <span>Pet Friendly</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-images reveal">
+                <img src="cabana 1/1.jpg" alt="Cabaña de madera" class="img-main shadow-lg">
+                <img src="casa VIP/2.jpg" alt="Vista al bosque" class="img-secondary shadow-lg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Ribbon -->
+    <div class="amenities-ribbon bg-sand">
+        <div class="container amenities-grid">
+            <div class="amenity">
+                <i class="ph ph-wifi-high"></i>
+                <span>Wi-Fi Alta Velocidad</span>
+            </div>
+            <div class="amenity">
+                <i class="ph ph-swimming-pool"></i>
+                <span>Piletas Exclusivas</span>
+            </div>
+            <div class="amenity">
+                <i class="ph ph-snowflake"></i>
+                <span>Aire Acondicionado</span>
+            </div>
+            <div class="amenity">
+                <i class="ph ph-campfire"></i>
+                <span>Parrillas y Fogón</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cabañas -->
+    <section id="cabanas" class="section cabins bg-light">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h4 class="section-kicker">Alojamiento</h4>
+                <h2 class="section-title">Diseñadas para integrarse al paisaje</h2>
+                <p class="section-subtitle">Elegí la cabaña que mejor se adapte a tu escapada. Cada detalle fue pensado para tu comodidad.</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Cabaña 1 -->
+                <div class="card cabin-card reveal delay-1" data-cabin="cabana 1">
+                    <div class="card-image-wrapper">
+                        <img src="cabana 1/1.jpg" alt="Cabaña 1">
+                        <div class="card-badge">Hasta 4 Personas</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Cabaña 1</h3>
+                        <p>Diseño elevado con ventanales de piso a techo que ofrecen vistas ininterrumpidas a la selva y entrada de luz natural.</p>
+                        <div class="card-amenities">
+                            <span><i class="ph ph-check-circle"></i> Deck Privado</span>
+                            <span><i class="ph ph-check-circle"></i> Cocina Equipada</span>
+                        </div>
+                        <button class="btn btn-outline w-full text-center mt-4">Ver Fotos y Galería</button>
+                    </div>
+                </div>
+
+                <!-- Cabaña 2 -->
+                <div class="card cabin-card reveal delay-2" data-cabin="cabana 2">
+                    <div class="card-image-wrapper">
+                        <img src="cabana 2/7.jpg" alt="Cabaña 2">
+                        <div class="card-badge">Hasta 6 Personas</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Cabaña 2</h3>
+                        <p>Amplia y acogedora, ideal para familias o grupos de amigos. Cuenta con galería privada y fácil acceso al sector de piletas.</p>
+                        <div class="card-amenities">
+                            <span><i class="ph ph-check-circle"></i> 2 Habitaciones</span>
+                            <span><i class="ph ph-check-circle"></i> Amplia Parrilla</span>
+                        </div>
+                        <button class="btn btn-outline w-full text-center mt-4">Ver Fotos y Galería</button>
+                    </div>
+                </div>
+
+                <!-- Cabaña 3 -->
+                <div class="card cabin-card reveal delay-3" data-cabin="cabana3">
+                    <div class="card-image-wrapper">
+                        <img src="cabana3/11.jpg" alt="Cabaña 3">
+                        <div class="card-badge">Para 2 Personas</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Cabaña 3</h3>
+                        <p>Un espacio íntimo y romántico pensado exclusivamente para parejas que buscan una desconexión total cerca de la naturaleza.</p>
+                        <div class="card-amenities">
+                            <span><i class="ph ph-check-circle"></i> Hidromasaje</span>
+                            <span><i class="ph ph-check-circle"></i> Vista al amanecer</span>
+                        </div>
+                        <button class="btn btn-outline w-full text-center mt-4">Ver Fotos y Galería</button>
+                    </div>
+                </div>
+
+                <!-- Cabaña 4 -->
+                <div class="card cabin-card reveal delay-4" data-cabin="cabana 4">
+                    <div class="card-image-wrapper">
+                        <img src="cabana 4/10.jpg" alt="Cabaña 4">
+                        <div class="card-badge">Hasta 4 Personas</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Cabaña 4</h3>
+                        <p>Perfecta para familias pequeñas. Ofrece gran iluminación, cocina equipada, y deck privado ideal para desayunar al aire libre frente al río.</p>
+                        <div class="card-amenities">
+                            <span><i class="ph ph-check-circle"></i> Deck Privado</span>
+                            <span><i class="ph ph-check-circle"></i> Cocina Completa</span>
+                        </div>
+                        <button class="btn btn-outline w-full text-center mt-4">Ver Fotos y Galería</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Casa VIP (Sección destacada) -->
+            <div class="vip-section reveal mt-5" id="casa-vip">
+                <div class="vip-card cabin-card" data-cabin="casa VIP">
+                    <div class="vip-image-wrapper">
+                        <img src="casa VIP/1.jpg" alt="Casa VIP Puerto Lagier">
+                        <div class="vip-badge">Alojamiento Premium</div>
+                    </div>
+                    <div class="vip-content">
+                        <span class="vip-kicker">Exclusividad & Lujo</span>
+                        <h2>Casa VIP</h2>
+                        <p>Nuestra opción más exclusiva para quienes buscan el máximo confort y privacidad. Equipada con amplios espacios, detalles de diseño premium, terraza propia con vistas inigualables al Paraná y servicios dedicados.</p>
+                        <div class="vip-details">
+                            <span><i class="ph ph-users"></i> Capacidad Premium</span>
+                            <span><i class="ph ph-waves"></i> Vista al Río</span>
+                            <span><i class="ph ph-sparkles"></i> Detalles de Lujo</span>
+                        </div>
+                        <div class="vip-actions">
+                            <button class="btn btn-secondary">Ver Fotos y Galería</button>
+                            <a href="https://wa.me/549XXXXXXXXX?text=Hola%20Puerto%20Lagier,%20me%20gustaría%20consultar%20disponibilidad%20para%20la%20Casa%20VIP" target="_blank" class="btn btn-primary">
+                                <i class="ph-fill ph-whatsapp-logo"></i> Consultar Reserva VIP
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="section gallery pb-0">
+        <div class="container text-center reveal">
+            <h4 class="section-kicker">Visuales</h4>
+            <h2 class="section-title">Un vistazo a tu próximo destino</h2>
+        </div>
+        <div class="gallery-grid mt-5">
+            <img class="reveal gallery-featured" src="cabana 4/13.jpg" alt="Detalle interior de cabaña">
+            <img class="reveal delay-1" src="cabana3/6.jpg" alt="Detalle interior de cabaña">
+            <img class="reveal delay-2" src="cabana 4/4.jpg" alt="Naturaleza selva misionera">
+            <img class="reveal delay-1" src="casa VIP/5.jpg" alt="Fogón bajo las estrellas">
+            <img class="reveal" src="cabana 1/3.jpg" alt="Piscina infinity">
+        </div>
+    </section>
+
+    <!-- Opiniones -->
+    <section id="opiniones" class="section testimonials bg-sand">
+        <div class="container text-center reveal">
+            <h4 class="section-kicker">Reseñas</h4>
+            <h2 class="section-title">Lo que dicen quienes nos eligen</h2>
+            
+            <div class="testimonials-slider mt-5">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="review-text">"El lugar es mágico. Fuimos en pareja y encontramos paz total. Las cabañas son hermosas, súper limpias y la atención es de primera. Volveremos sin dudas."</p>
+                    <div class="reviewer">
+                        <div class="avatar">M</div>
+                        <div class="reviewer-info">
+                            <strong>Mariana Lopez</strong>
+                            <span>Hace 2 semanas</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Simulación de más tarjetas -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="review-text">"Excelente ubicación para ir en familia. Los chicos disfrutaron muchísimo del río y las piletas. Sentis que estás en medio de la selva pero con todas las comodidades."</p>
+                    <div class="reviewer">
+                        <div class="avatar bg-blue">D</div>
+                        <div class="reviewer-info">
+                            <strong>Diego F.</strong>
+                            <span>Hace 1 mes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación -->
+    <section id="ubicacion" class="section location">
+        <div class="container grid-about align-center">
+            <div class="location-map reveal shadow-lg">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m3!1d14167.098485764032!2d-55.77259648937989!3d-27.46197177579124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9457be2fa2659e51%3A0xe54d6df111eed6c5!2sPuerto%20Lagier!5e0!3m2!1ses!2sar!4v1700000000000!5m2!1ses!2sar" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="location-text reveal">
+                <h4 class="section-kicker">Dónde estamos</h4>
+                <h2 class="section-title">El corazón de Candelaria</h2>
+                <p>Nos encontramos a escasos kilómetros del centro de Posadas, en la histórica y verde localidad de Candelaria, bordeando el majestuoso Río Paraná.</p>
+                <ul class="location-list mt-4">
+                    <li><i class="ph ph-car"></i> A 25 min de Posadas Capital.</li>
+                    <li><i class="ph ph-airplane-tilt"></i> A 40 min del Aeropuerto Internacional.</li>
+                    <li><i class="ph ph-map-trifold"></i> Cercanía a ruinas jesuíticas y senderos selváticos.</li>
+                </ul>
+                <a href="https://share.google/LCcAZYjoHYkj7Gw6P" target="_blank" class="btn btn-primary mt-4">
+                    <i class="ph ph-map-trifold"></i> Cómo llegar en Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reserva y Contacto -->
+    <section id="reservar" class="section cta bg-forest text-white">
+        <div class="container grid-about">
+            <div class="cta-text reveal">
+                <h2 class="section-title text-white">Asegurá tu escapada perfecta</h2>
+                <p class="section-subtitle">Completá el formulario para consultar disponibilidad o envianos un WhatsApp directo para una respuesta inmediata de nuestro equipo.</p>
+                
+                <a href="https://wa.me/549XXXXXXXXX?text=Hola%20Puerto%20Lagier,%20me%20gustaría%20consultar%20disponibilidad" target="_blank" class="btn btn-whatsapp mt-4">
+                    <i class="ph-fill ph-whatsapp-logo"></i> Consultar por WhatsApp
+                </a>
+                
+                <div class="contact-info mt-5">
+                    <p><i class="ph ph-phone"></i> +54 9 XXXX-XXXX</p>
+                    <p><i class="ph ph-envelope"></i> info@puertolagier.com</p>
+                </div>
+            </div>
+            
+            <div class="cta-form reveal delay-1">
+                <form id="reservationForm" class="glass-form">
+                    <h3 class="form-title">Consultar Disponibilidad</h3>
+                    
+                    <div class="form-group">
+                        <label for="name">Nombre y Apellido</label>
+                        <input type="text" id="name" required placeholder="Ej: Juan Pérez">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkin">Ingreso</label>
+                            <input type="date" id="checkin" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout">Egreso</label>
+                            <input type="date" id="checkout" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="guests">Cantidad de personas</label>
+                        <select id="guests">
+                            <option value="1-2">1 - 2 pax</option>
+                            <option value="3-4">3 - 4 pax</option>
+                            <option value="5-6">5 - 6 pax</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-full">Solicitar Presupuesto</button>
+                    <div id="formStatus" class="form-status mt-3 hidden">¡Consulta enviada con éxito! Nos contactaremos pronto.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="logo/logo puerto lagier vectores-01.png" alt="Puerto Lagier Logo" class="footer-logo">
+                <p>Un espacio donde el tiempo se frena y la naturaleza abraza.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <a href="#experiencia">Experiencia</a>
+                <a href="#cabanas">Cabañas</a>
+                <a href="#ubicacion">Ubicación</a>
+            </div>
+            <div class="footer-social">
+                <h4>Seguinos</h4>
+                <a href="https://www.instagram.com/puertolagier/" target="_blank"><i class="ph ph-instagram-logo"></i> Instagram</a>
+                <a href="https://www.facebook.com/puertolagier/?locale=es_LA" target="_blank"><i class="ph ph-facebook-logo"></i> Facebook</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; <span id="year"></span> Puerto Lagier. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close"><i class="ph ph-x"></i></span>
+        <button class="lightbox-prev" aria-label="Foto anterior"><i class="ph ph-caret-left"></i></button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Galería Puerto Lagier">
+        </div>
+        <button class="lightbox-next" aria-label="Siguiente foto"><i class="ph ph-caret-right"></i></button>
+        <div class="lightbox-counter">1 / 1</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
